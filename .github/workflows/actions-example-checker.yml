@@ -7,6 +7,6 @@ permissions:
 
 jobs:
   validate-examples:
-    uses: devops-actions/.github/.github/workflows/actions-example-checker.yml@8d8663c88ecbf1ec0da06c0e830055512a6b3890 # main
+    uses: devops-actions/.github/.github/workflows/actions-example-checker.yml@cc37a8ea84a2734058e377bd559593e73acd3925 # main
     permissions:
       contents: read
