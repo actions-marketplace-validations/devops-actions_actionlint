@@ -9,6 +9,6 @@ permissions:
   
 jobs:
   dependabot:
-    uses: devops-actions/.github/.github/workflows/approve-dependabot-pr.yml@8d8663c88ecbf1ec0da06c0e830055512a6b3890 # main
+    uses: devops-actions/.github/.github/workflows/approve-dependabot-pr.yml@cc37a8ea84a2734058e377bd559593e73acd3925 # main
     secrets:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
